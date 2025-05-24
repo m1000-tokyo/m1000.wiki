@@ -14,6 +14,7 @@ You can call me **M1000** — that's my coder handle 👨‍💻.
 - **Theme:** Anime-inspired ricing project in progress
 - **Languages & Tools I Explore:**  
   - Python, JavaScript, Bash, HTML/CSS  
+  - C, C++, Rust, Lua  
   - System customization (WM, dotfiles)  
   - Creative use of CLI tools  
 
@@ -91,3 +92,13 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
+
+📬 Contact Me
+Feel free to reach out if you want to connect, collaborate, or just talk about code or anime!
+
+Email: contac.m1000@proton.me
+
+Discord: rd_zs
+
+Coder Tag: M1000
